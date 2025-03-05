@@ -23,7 +23,9 @@ Het feit dat ik veel sneller kan werken zonder telkens een GUI zoals Github Desk
 **Wat betekent dit voor mijn ontwikkeling?**  
 Ik kan hiermee als ik vaker oefen efficiënter werken en sneller projecten opzetten en beheren. De commandline voelt niet langer als een obstakel, maar als een krachtige tool.  
 
----
+
+***
+
  
 
 ## **Wat is Vite?**
@@ -46,29 +48,75 @@ Code-splitting, CSS-preprocessing, Dynamic imports, Snelle builds
 Vite is supersnel tijdens ontwikkeling en maakt kleine, geoptimaliseerde bestanden voor productie.
   
 
----
+***
 
-## **Container Queries & `:has()`**  
-**Wat heb ik geleerd?**  
-Container queries laten me stijlen toepassen op basis van de grootte van een element in plaats van het hele viewport. Dit maakt componenten flexibeler en minder afhankelijk van media queries. De `:has()` selector werkt als een "parent selector" en laat me conditionele stijlen toepassen zonder gebruik van extra classes of JavaScript.  
 
-**Wat vind ik interessant?**  
-Vooral hoe container queries een game-changer zijn voor herbruikbare componenten en hoe `:has()` veel complexe CSS-oplossingen kan vervangen die je met extra HTML of JavaScript moest oplossen.  
+## Container Queries
 
-**Wat betekent dit voor mijn ontwikkeling?**  
-Ik kan nu responsive en modulaire componenten bouwen zonder hacky workarounds, waardoor mijn CSS schoner en efficiënter wordt.  
+### Wat heb ik geleerd?
+Container queries laten me stijlen toepassen op basis van de grootte van een element in plaats van het hele viewport. Dit maakt componenten flexibeler en minder afhankelijk van media queries.
 
----
+## Codevoorbeeld:
 
-## **Key={id} in Svelte**  
-**Wat heb ik geleerd?**  
-Svelte gebruikt `key={id}` in `{#each}` loops om te bepalen welke elementen behouden of opnieuw gerenderd moeten worden. Dit is vooral nuttig bij dynamische lijsten, zodat updates correct worden weergegeven.  
+```css
+.card {
+    container-type: inline-size;
+}
 
-**Wat vind ik interessant?**  
-Ik snap nu waarom zonder een key oude elementen niet altijd correct worden geüpdatet. Dit inzicht helpt me om efficiëntere en voorspelbare UI’s te maken.  
+.card:container(400px) {
+    background-color: lightblue;
+}
 
-**Wat betekent dit voor mijn ontwikkeling?**  
-Ik ben beter in staat om state management en lijst-rendering in Svelte correct toe te passen, wat leidt tot betere performance en minder bugs in dynamische UI’s.  
+.card:container(600px) {
+    background-color: lightgreen;
+}
+```
+### Wat doet deze code?
 
----
+In dit voorbeeld wordt de grootte van de `.card` container gebruikt om stijlen toe te passen. Het `container-type: inline-size;` geeft aan dat de container wordt gemeten op basis van de breedte.
+
+- Wanneer de container smaller dan 400px is, wordt de achtergrondkleur `lightblue`.
+- Wanneer de container groter dan 600px is, wordt de achtergrondkleur `lightgreen`.
+
+### Wat is het voordeel?
+
+Met container queries kan ik stijlen dynamisch aanpassen op basis van de grootte van de container, wat de flexibiliteit en herbruikbaarheid van mijn componenten vergroot zonder afhankelijk te zijn van de viewportgrootte of complexe media queries.
+
+
+
+
+***
+ 
+
+## `:has()` Selector
+De `:has()` selector werkt als een "parent selector" en laat me conditionele stijlen toepassen zonder gebruik van extra classes of JavaScript.
+
+### Codevoorbeeld:
+
+```css
+.court:has(.shooting-score) .scoreboard {
+    color: green;
+    font-weight: bold;
+    transition: color 0.3s ease-in-out;
+}
+
+.court:has(.shooting-miss) .scoreboard {
+    color: red;
+    font-weight: bold;
+    transition: color 0.3s ease-in-out;
+}
+```
+
+### Wat doet deze code?
+In dit voorbeeld wordt de `:has()` selector gebruikt om stijlen te conditioneren op basis van de aanwezigheid van bepaalde elementen binnen de `.court `container.
+
+- De eerste regel past stijlen toe op de `.scoreboard` binnen een` .court` element als er een `.shooting-score` element aanwezig is. Het maakt de tekst groen en vetgedrukt.
+- De tweede regel past stijlen toe op de `.scoreboard` binnen een `.court` element als er een `.shooting-miss` element aanwezig is. Het maakt de tekst rood en vetgedrukt.
+
+### Wat is het voordeel?
+Met `:has()` hoef ik geen extra JavaScript of complexere HTML-structuren te gebruiken om de stijl van een element te bepalen op basis van de inhoud van zijn ouder. Het maakt het veel eenvoudiger om dynamisch stijlen toe te passen.
+
+
+
+
 
