@@ -39,11 +39,8 @@ Vite is een snelle front-end build tool die vooral wordt gebruikt voor moderne J
    - Vite gebruikt Rollup om je code samen te voegen en te optimaliseren. Vite Rollup is de bundler die Vite gebruikt om je code te optimaliseren voor productie. Het combineert en minimaliseert je bestanden zodat ze sneller laden op de website
 
 4. Automatische optimalisaties
-   - Ondersteuning voor:
-     ✅ Code-splitting
-     ✅ CSS-preprocessing
-     ✅ Dynamic imports
-     ✅ Snelle builds
+   - Ondersteuning voor: 
+Code-splitting, CSS-preprocessing, Dynamic imports, Snelle builds
 
 ### Samengevat:
 Vite is supersnel tijdens ontwikkeling en maakt kleine, geoptimaliseerde bestanden voor productie.
@@ -52,35 +49,35 @@ Vite is supersnel tijdens ontwikkeling en maakt kleine, geoptimaliseerde bestand
 ---
 
 ## **Container Queries & `:has()`**  
-💡 **Wat heb ik geleerd?**  
-Container queries laten me stijlen toepassen op basis van de grootte van een element in plaats van het hele viewport. Dit maakt mijn componenten flexibeler en minder afhankelijk van media queries. De `:has()` selector werkt als een "parent selector" en laat me conditionele stijlen toepassen zonder extra classes of JavaScript.  
+**Wat heb ik geleerd?**  
+Container queries laten me stijlen toepassen op basis van de grootte van een element in plaats van het hele viewport. Dit maakt componenten flexibeler en minder afhankelijk van media queries. De `:has()` selector werkt als een "parent selector" en laat me conditionele stijlen toepassen zonder gebruik van extra classes of JavaScript.  
 
-🔍 **Wat vind ik interessant?**  
-Vooral hoe container queries een game-changer zijn voor herbruikbare componenten en hoe `:has()` veel complexe CSS-oplossingen kan vervangen die ik eerder met extra HTML of JavaScript moest oplossen.  
+**Wat vind ik interessant?**  
+Vooral hoe container queries een game-changer zijn voor herbruikbare componenten en hoe `:has()` veel complexe CSS-oplossingen kan vervangen die je met extra HTML of JavaScript moest oplossen.  
 
-🚀 **Wat betekent dit voor mijn ontwikkeling?**  
+**Wat betekent dit voor mijn ontwikkeling?**  
 Ik kan nu responsive en modulaire componenten bouwen zonder hacky workarounds, waardoor mijn CSS schoner en efficiënter wordt.  
 
 ---
 
 ## **Key={id} in Svelte**  
-💡 **Wat heb ik geleerd?**  
+**Wat heb ik geleerd?**  
 Svelte gebruikt `key={id}` in `{#each}` loops om te bepalen welke elementen behouden of opnieuw gerenderd moeten worden. Dit is vooral nuttig bij dynamische lijsten, zodat updates correct worden weergegeven.  
 
-🔍 **Wat vind ik interessant?**  
+**Wat vind ik interessant?**  
 Ik snap nu waarom zonder een key oude elementen niet altijd correct worden geüpdatet. Dit inzicht helpt me om efficiëntere en voorspelbare UI’s te maken.  
 
-🚀 **Wat betekent dit voor mijn ontwikkeling?**  
+**Wat betekent dit voor mijn ontwikkeling?**  
 Ik ben beter in staat om state management en lijst-rendering in Svelte correct toe te passen, wat leidt tot betere performance en minder bugs in dynamische UI’s.  
 
 ---
 
 ## **Utility Classes**  
-💡 **Wat heb ik geleerd?**  
+**Wat heb ik geleerd?**  
 Utility-first CSS maakt styling sneller en consistenter. Met Tailwind kan ik stijlen direct in mijn HTML zetten zonder custom CSS te schrijven. Als alternatief kan ik zelf een utility-systeem opzetten door veelgebruikte stijlen in CSS classes te bundelen.  
 
-🔍 **Wat vind ik interessant?**  
+**Wat vind ik interessant?**  
 Ik zie nu hoe utility classes het makkelijker maken om herbruikbare stijlen te beheren en CSS files overzichtelijk te houden. Ook bespaar ik tijd doordat ik minder context hoef te switchen tussen HTML en CSS.  
 
-🚀 **Wat betekent dit voor mijn ontwikkeling?**  
+**Wat betekent dit voor mijn ontwikkeling?**  
 Mijn CSS workflow is veel sneller en gestroomlijnder. Ik kan stijlen efficiënter toepassen zonder steeds nieuwe CSS-regels te schrijven.  
