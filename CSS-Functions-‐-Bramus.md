@@ -2,11 +2,13 @@
 
 ## Waar gaat de blogpost over?
 
-De blogpost gaat over een nieuwe CSS-functie die in ontwikkeling is: **CSS Custom Functions**. Met deze functie is het mogelijk om je eigen CSS-functies te maken die dynamische waarden kunnen berekenen. Dit kan bijvoorbeeld helpen om stijlen automatisch aan te passen aan de light of dark mode van een gebruiker.
+De blogpost gaat over een nieuwe CSS-functie die in ontwikkeling is: **CSS Custom Functions**. 
+
+Met deze functie is het mogelijk om je eigen CSS-functies te maken die dynamische waarden kunnen berekenen. Dit kan bijvoorbeeld helpen om stijlen automatisch aan te passen aan de light of dark mode van een gebruiker.
 
 ## Voorbeeld
 
-Een voorbeeld van een CSS Custom Function om de kleur van de achtergrond te veranderen op basis van de modus van de gebruiker:
+Een voorbeeld van een CSS Custom Function om de kleur van de achtergrond te veranderen op basis van de mode van de gebruiker:
 
 ```css
 @function --light-dark(--light, --dark) {
