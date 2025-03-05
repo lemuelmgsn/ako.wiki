@@ -1,6 +1,6 @@
 ## **Commandline**  
 **Wat heb ik geleerd?**  
-Ik begrijp nu hoe de commandline werkt en waarom het handig is voor front-end development. Ik weet niet hoe ik door mijn bestanden kan navigeren en beheren met `cd`, `ls`, `mkdir`, `rm` en `mv`.
+Ik begrijp nu hoe de commandline werkt en waarom het handig is voor front-end development. Ik weet nu hoe ik door mijn bestanden kan navigeren en beheren met `cd`, `ls`, `mkdir`, `rm` en `mv`.
 
 Hieronder de functies van deze afkortingen:
 
@@ -8,13 +8,20 @@ Hieronder de functies van deze afkortingen:
 * `ls` = lijst, toont inhoud van de map
 * `mkdir` = make directory, nieuwe map aanmaken
 * `rm` = remove, verwijdert bestanden
+* `mv` = move, mappen verplaatsen of hernoemen
+* `code .` = open de huidige map in visual studio code
+
+* `npm install` = installeert de benodigde pakketten die in het bestand package.json staan.
+* `npm run build` = genereert de geoptimaliseerde bestanden voor productie in een map
+* `npm run dev` = start de server en maakt je project lokaal toegankelijk, vaak via http://localhost:
+* `npm run preview `= start een server die de geoptimaliseerde versie van je project toont.
   
 
-🔍 **Wat vind ik interessant?**  
-Het feit dat ik veel sneller kan werken zonder telkens een GUI te openen. Ook snap ik nu beter hoe tools als Vite draaien onder de motorkap, omdat ik commando’s zelf uitvoer.  
+**Wat vind ik interessant?**  
+Het feit dat ik veel sneller kan werken zonder telkens een GUI zoals Github Desktop te openen. Ook snap ik nu beter hoe tools als Vite draaien onder de water omdat ik de commando’s zelf uitvoer.  
 
-🚀 **Wat betekent dit voor mijn ontwikkeling?**  
-Ik kan efficiënter werken en sneller projecten opzetten en beheren. De commandline voelt niet langer als een obstakel, maar als een krachtige tool.  
+**Wat betekent dit voor mijn ontwikkeling?**  
+Ik kan hiermee als ik vaker oefen efficiënter werken en sneller projecten opzetten en beheren. De commandline voelt niet langer als een obstakel, maar als een krachtige tool.  
 
 ---
  
