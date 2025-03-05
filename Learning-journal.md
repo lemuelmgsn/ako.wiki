@@ -23,6 +23,9 @@ Het feit dat ik veel sneller kan werken zonder telkens een GUI zoals Github Desk
 **Wat betekent dit voor mijn ontwikkeling?**  
 Ik kan hiermee als ik vaker oefen efficiënter werken en sneller projecten opzetten en beheren. De commandline voelt niet langer als een obstakel, maar als een krachtige tool.  
 
+![image](https://github.com/user-attachments/assets/500d080f-ab1f-40be-90ac-1091535d12da)
+
+
 
 ***
 
