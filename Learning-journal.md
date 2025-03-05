@@ -72,12 +72,3 @@ Ik ben beter in staat om state management en lijst-rendering in Svelte correct t
 
 ---
 
-## **Utility Classes**  
-**Wat heb ik geleerd?**  
-Utility-first CSS maakt styling sneller en consistenter. Met Tailwind kan ik stijlen direct in mijn HTML zetten zonder custom CSS te schrijven. Als alternatief kan ik zelf een utility-systeem opzetten door veelgebruikte stijlen in CSS classes te bundelen.  
-
-**Wat vind ik interessant?**  
-Ik zie nu hoe utility classes het makkelijker maken om herbruikbare stijlen te beheren en CSS files overzichtelijk te houden. Ook bespaar ik tijd doordat ik minder context hoef te switchen tussen HTML en CSS.  
-
-**Wat betekent dit voor mijn ontwikkeling?**  
-Mijn CSS workflow is veel sneller en gestroomlijnder. Ik kan stijlen efficiënter toepassen zonder steeds nieuwe CSS-regels te schrijven.  
