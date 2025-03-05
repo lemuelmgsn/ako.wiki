@@ -10,6 +10,7 @@ Dit is een wiki waar ik mijn nieuwste frontend ontwikkelingen en bevindingen doc
 * Wat het betekent voor mijn ontwikkeling?
 
 # Blogs die ik heb gelezen 
+Hier staat een lijstje van een paar blogs over nieuwe front end ontwikkelingen die ik heb gelezen en gedocumenteerd
 
 ### [CSS functions - Bramus](https://github.com/lemuelmgsn/ako/wiki/CSS-Functions-%E2%80%90-Bramus)
 
