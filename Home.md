@@ -1,5 +1,5 @@
-# Learning journal
-Dit is een wiki waar ik mijn nieuwste frontend ontwikkelingen bevindingen documenteer, hierbij stel ik de volgende vragen wanneer ik iets nieuws heb gevonden en documenteer ik deze:
+# Front-end bevindingen 
+Dit is een wiki waar ik mijn nieuwste frontend ontwikkelingen en bevindingen documenteer, hierbij stel ik de volgende vragen wanneer ik iets nieuws heb gevonden en documenteer ik deze:
 
 * Waar gaat de blogpost over?
 
