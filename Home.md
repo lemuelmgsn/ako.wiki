@@ -1,5 +1,5 @@
 # Learning journal
-Dit is een wiki waar ik mijn nieuwste frontend ontwikkelingen documenteer, hierbij stel ik de volgende vragen wanneer ik iets nieuws heb gevonden:
+Dit is een wiki waar ik mijn nieuwste frontend ontwikkelingen bevindingen documenteer, hierbij stel ik de volgende vragen wanneer ik iets nieuws heb gevonden en documenteer ik deze:
 
 * Waar gaat de blogpost over?
 
@@ -9,6 +9,15 @@ Dit is een wiki waar ik mijn nieuwste frontend ontwikkelingen documenteer, hierb
 
 * Wat het betekent voor mijn ontwikkeling?
 
-## [Decoding CSS Selectors: :has(:not) vs :not(:has)](https://polypane.app/blog/decoding-css-selectors-has-not-vs-not-has/?utm_source=CSS-Weekly&utm_medium=newsletter&utm_campaign=issue-606-february-19-2025)
+# Blogs die ik heb gelezen 
 
+### [CSS functions - Bramus](https://github.com/lemuelmgsn/ako/wiki/CSS-Functions-%E2%80%90-Bramus)
+
+### [Decoding CSS Selectors: :has(:not) vs :not(:has)](https://github.com/lemuelmgsn/ako/wiki/Decoding-CSS-Selectors:-:has(:not)-vs-:not(:has))
+
+### [How to use attr()](https://github.com/lemuelmgsn/ako/wiki/How-to-use-attr())
+
+### [Hue.tools](https://github.com/lemuelmgsn/ako/wiki/hue.tools)
+
+### [The Web on Mobile](https://github.com/lemuelmgsn/ako/wiki/The-Web-on-Mobile)
 
