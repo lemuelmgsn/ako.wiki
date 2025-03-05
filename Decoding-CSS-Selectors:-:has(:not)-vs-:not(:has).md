@@ -1,6 +1,6 @@
 # [Decoding CSS Selectors: :has(:not) vs :not(:has)](https://polypane.app/blog/decoding-css-selectors-has-not-vs-not-has/?utm_source=CSS-Weekly&utm_medium=newsletter&utm_campaign=issue-606-february-19-2025)
 
-## Wat je kunt leren uit deze blogpost:
+## Waar gaat de blogpost over?
 
 CSS-selectors zoals `:is()`, `:not()` en `:has()` zijn krachtige tools om specifieke elementen te selecteren. In deze blogpost laat Polypane zien hoe je deze selectors kunt combineren en onderzoeken ze het verschil tussen `:has(:not())` en `:not(:has())` en hoe deze selectors elementen kunnen selecteren op basis van de aanwezigheid of afwezigheid van bepaalde elementen.
 
@@ -17,8 +17,26 @@ CSS-selectors zoals `:is()`, `:not()` en `:has()` zijn krachtige tools om specif
 </div>
 ```
 
-- `:has(:not(img))` selecteert alle `.card` elementen die een niet-`img` kind bevatten (dus beide `.card` elementen in het voorbeeld).
-- `:not(:has(img))` selecteert alleen `.card` elementen die geen `img` bevatten (dus alleen de tweede `.card`).
+### Selector: `:has(:not(img))`
+Dit betekent: Selecteer elk `.card` element dat een kind bevat dat geen `img` is.
+
+In dit geval:
+
+- De eerste `.card` heeft een `<p>` als kind (geen `img`), dus deze wordt geselecteerd.
+- De tweede `.card` heeft een `<p>` als kind en een `img` element, maar het heeft nog steeds een niet-`img` kind (de `<p>`), dus deze wordt ook geselecteerd.
+
+Conclusie: Beide `.card` elementen worden geselecteerd, omdat ze allebei een niet-`img` kind bevatten.
+
+### Selector: `:not(:has(img))`
+Dit betekent: Selecteer elk `.card` element dat **geen** `img` bevat.
+
+In dit geval:
+
+- De eerste `.card` heeft geen `img`, dus deze wordt geselecteerd.
+- De tweede `.card` bevat wel een `img`, dus deze wordt **niet** geselecteerd.
+
+Conclusie: Alleen de eerste `.card` wordt geselecteerd, omdat dit de enige is zonder een `img` element.
+
 
 
 ## Waarom is dit handig?
