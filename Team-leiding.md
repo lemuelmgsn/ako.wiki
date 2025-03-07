@@ -33,6 +33,12 @@
 - Weten waar mijn teamgenoten mee bezig zijn.
 - Plannen wat we moeten aanpakken de komende sprints (statistieken pagina en settings pagina)
 
+## Feedback na reparatie assessment:
+
+- Vaker bij docenten(Joost), eerste jaars of mede-studenten komen. om iets te laten zien/vragen. Beter te veel dan te weinig.
+- Beter laten zien dat ik hierin ook echt ontwikkel, in de reparatie was de bewijslast die ik voor het "samen/delen met anderen" best onder niveau nog. 
+- Manier zoeken om dit toch te doen terwijl ik mezelf blijf.
+
 
 
 
