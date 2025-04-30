@@ -28,3 +28,5 @@ Hier staat een lijstje van een paar blogs over nieuwe front end ontwikkelingen d
 
 ### [Minimal CSS-only blurryy image placeholder](https://github.com/lemuelmgsn/ako/wiki/Minimal-CSS%E2%80%90only-blurry-image-placeholders)
 
+### [A customizable `<select>` element with rich HTML content](https://github.com/lemuelmgsn/ako/wiki/A-customizable-%60-select-%60-element-with-rich-HTML-content#a-customizable-select-element-with-rich-html-content)
+
