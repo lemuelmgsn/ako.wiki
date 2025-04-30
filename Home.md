@@ -32,3 +32,5 @@ Hier staat een lijstje van een paar blogs over nieuwe front end ontwikkelingen d
 
 ### [Carousels with CSS](https://github.com/lemuelmgsn/ako/wiki/Carousels-with-CSS)
 
+### [Item Flow, Part 1: A new unified concept for layout](https://github.com/lemuelmgsn/ako/wiki/Item-Flow,-Part-1:-A-new-unified-concept-for-layout)
+
