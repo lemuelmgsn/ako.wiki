@@ -24,3 +24,7 @@ Hier staat een lijstje van een paar blogs over nieuwe front end ontwikkelingen d
 
 ### [The Web on Mobile](https://github.com/lemuelmgsn/ako/wiki/The-Web-on-Mobile)
 
+***
+
+### [Minimal CSS-only blurryy image placeholder](https://github.com/lemuelmgsn/ako/wiki/Minimal-CSS%E2%80%90only-blurry-image-placeholders)
+
