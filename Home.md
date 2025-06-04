@@ -34,3 +34,12 @@ Hier staat een lijstje van een paar blogs over nieuwe front end ontwikkelingen d
 
 ### [Item Flow, Part 1: A new unified concept for layout](https://github.com/lemuelmgsn/ako/wiki/Item-Flow,-Part-1:-A-new-unified-concept-for-layout)
 
+***
+
+### [Creating Blob Shapes using clip‐path: shape()](https://github.com/lemuelmgsn/ako/wiki/Creating-Blob-Shapes-using-clip%E2%80%90path:-shape())
+
+### [HTML5 Elements You Didn't Know You Need](https://github.com/lemuelmgsn/ako/wiki/HTML5-Elements-You-Didn't-Know-You-Need)
+
+### [The Height Enigma](https://github.com/lemuelmgsn/ako/wiki/The-Height-Enigma)
+
+### [Web Animations Today and Tomorrow](https://github.com/lemuelmgsn/ako/wiki/Web-Animations-Today-and-Tomorrow)
