@@ -4,32 +4,52 @@
 
 ## Waar gaat de video over?
 
-In deze talk van Bramus Van Damme (Chrome Developer Relations) krijg je een uitgebreid overzicht van moderne webanimaties. Hij laat zien hoe subtiele animaties bijdragen aan betere UX, welke nieuwe CSS-functies beschikbaar zijn, en hoe je deze kunt toepassen met performance en toegankelijkheid in gedachten. Nieuwe features zoals `@starting-style`, `interpolate-size`, scroll-driven animations en view transitions komen aan bod.
+In deze talk van Bramus Van Damme (Chrome Developer Relations Engineer bij Google) krijg je een uitgebreid overzicht van moderne animatietechnieken op het web. De video is bedoeld voor ontwikkelaars die animaties willen gebruiken om gebruikers beter te begeleiden, te informeren of simpelweg de interface plezieriger te maken. Bramus laat niet alleen bestaande tools zien zoals CSS transitions en Web Animations API, maar introduceert ook nieuwe CSS-features zoals `@starting-style`, `interpolate-size`, scroll-driven animations en view transitions.
 
 ## Wat heb ik geleerd?
 
-- **@starting-style (CSS)**: Hiermee kun je de *beginwaarden* van animaties declareren, zelfs voordat het element zichtbaar is. Ondersteund sinds Chrome 116 en Safari 17.5.
+### Subtiele animaties verbeteren UX
+- Animaties helpen bij het aanduiden van statusveranderingen, geven feedback, voorkomen desoriëntatie en versterken signifiers (volgens onderzoek van Nielsen Norman Group).
+- Ze moeten altijd unobtrusive zijn, kort en respectvol voor gebruikers met `prefers-reduced-motion`.
 
-- **interpolate-size**: Maakt het mogelijk om tussen vaste waardes en intrinsieke waardes (`auto`, `max-content`) te animeren. Dit opent eindelijk de deur naar vloeiende `width` en `height`-transities tussen bijvoorbeeld `100px` en `fit-content`.
+### CSS @starting-style
+- Met `@starting-style` kun je animaties starten vanuit een toestand *voordat* een element zichtbaar is.
+- Geschikt voor het animeren van componenten zoals modals of dialogs die initieel niet gerenderd worden.
+- Ondersteund sinds Chrome 116, Safari 17.5. Firefox werkt eraan.
 
-- **scroll-driven animations**: Animaties die hun voortgang baseren op scrollgedrag. Handig voor het animeren van elementen bij scroll binnen of buiten het viewport. Ondersteund in Chrome en Safari TP. Demo’s en uitleg staan op [scroll-driven-animations.style](https://scroll-driven-animations.style).
+### CSS Interpolate-size
+- Tot voor kort kon je niet animeren van `100px` naar `max-content`. Nu kan dat wél met `interpolate-size: allow-keywords`.
+- Werkt voor waarden als `auto`, `min-content`, `fit-content`, `max-content`.
+- Optioneel te activeren op `:root` of specifieke subtree.
 
-- **view transitions**:
-  - Maakt soepele transities mogelijk tussen UI-staten of pagina's.
-  - Werkt via `document.startViewTransition()` of gewoon via een link tussen pagina’s.
-  - Nieuwe features zoals `view-transition-name: match-element`, `attr()` ondersteuning en automatisch gegenereerde transition-names.
-  - Ondersteund in Chrome en Safari, Firefox volgt binnen Interop 2025.
+### Scroll-driven animations
+- Nieuwe techniek waarbij je een animatie koppelt aan scrollprogressie.
+- Hiermee kun je elementen laten binnenkomen bij scroll of headers dynamisch laten verkleinen.
+- Beschikbaar in Chrome 115+, Safari Technology Preview. Firefox werkt aan ondersteuning.
+- Tooling + uitleg beschikbaar op [scroll-driven-animations.style](https://scroll-driven-animations.style).
 
-- **Nested view transition groups**: Hiermee kunnen view transitions binnen een container beperkt worden tot dat specifieke element — ideaal voor complexe UIs.
+### View Transitions
+- Maakt soepele overgangen tussen UI-staten mogelijk via snapshots.
+- Ondersteunt zowel same-document als cross-document navigaties.
+- Kan getriggerd worden met `document.startViewTransition()` of gewoon via een `<a>`-link.
+- Ondersteund in Chrome en Safari, Firefox volgt via Interop 2025.
 
-- **Scoped transitions** (in ontwikkeling): Start een transition op een specifiek DOM-element i.p.v. de hele pagina. Hierdoor kunnen meerdere transitions tegelijk bestaan zonder elkaar te beïnvloeden.
+### Nieuwe View Transition Features
+- `view-transition-name: match-element`: automatische naamgeneratie voor snapshots.
+- `attr()` functie: je kunt transition-namen dynamisch ophalen uit attributen zoals `id`.
+- `view-transition-class`: class targeting voor snapshots.
+- Nested view transition groups: snapshots van child-elementen kunnen correct geclipt worden binnen parents.
+- Scoped transitions (experimenteel): transitions alleen op een specifiek element i.p.v. hele document.
 
-- **Toegankelijkheid**: Gebruik `prefers-reduced-motion` om gebruikers met bewegingsgevoeligheid tegemoet te komen. Verminder dan bijv. animatieafstand, gebruik `cross-fade` i.p.v. beweging.
-
-- **Performance & UX**: Animaties moeten snel (100–300ms) en intuïtief zijn, met goede easing-curves (zoals `ease-out` bij binnenkomst, `ease-in` bij vertrek).
+### Best Practices voor animaties
+- **Duur**: 100–300ms voor meest interacties, 300–400ms voor grote layout-shifts.
+- **Easing**: gebruik altijd easing curves. `ease-out` voor binnenkomst, `ease-in` voor vertrek. Vermijd `linear`.
+- **Toegankelijkheid**: gebruik `prefers-reduced-motion` om motion voor gevoelige gebruikers te beperken.
+- **Consistentie**: bijv. dialogs altijd fade+scale in/out met backdrop sync.
 
 ## Voorbeeldcode
 
+### @starting-style met dialog
 ```css
 @starting-style {
   dialog {
@@ -45,6 +65,7 @@ In deze talk van Bramus Van Damme (Chrome Developer Relations) krijg je een uitg
 }
 ```
 
+### Interpolate-size met hover
 ```css
 :root {
   interpolate-size: allow-keywords;
@@ -56,14 +77,31 @@ button:hover {
 }
 ```
 
+### Scroll-driven animation voorbeeld
+```css
+@scroll-timeline myTimeline {
+  source: auto;
+  scroll-offsets: start 0%, end 100%;
+}
+
+.image {
+  animation: fadeIn linear both;
+  animation-timeline: myTimeline;
+}
+```
+
 ## Wat vind ik interessant?
 
-De combinatie van performance, UX én toegankelijkheid maakt dit een sterke presentatie. Het laat zien hoe CSS zich ontwikkelt richting fijnmazige controle over animaties, zonder dat je hoeft terug te vallen op zwaardere JS-oplossingen. Vooral de interpolatie van intrinsieke waarden en view transitions met automatisch gegenereerde namen maken het bouwen van moderne animatie-ervaringen veel eenvoudiger.
+De talk laat zien hoe modern CSS zich ontwikkelt naar animatie als *volwaardige* ontwerptool, zonder noodzaak voor JS-libraries. De combinatie van `@starting-style`, `interpolate-size`, en view transitions geeft veel controle over state changes. Vooral het feit dat browsers steeds beter samenwerken (Interop) is veelbelovend voor brede inzetbaarheid.
+
+De link naar [scroll-driven-animations.style](https://scroll-driven-animations.style) is een handige centrale plek om demos, tools en tutorials te vinden. Ook de nuance tussen entry/exit-durations en easing-curves maakt deze talk praktisch toepasbaar.
 
 ## Wat betekent dit voor mijn ontwikkeling?
 
-Ik ga experimenteren met `@starting-style`, `interpolate-size` en scroll-driven animations in mijn eigen projecten. De integratie met bestaande platform-API's voelt robuust aan en motiveert om minder JS-heavy oplossingen te gebruiken. Ook ben ik me bewuster geworden van hoe ik animaties toegankelijk en performant kan houden.
-
----
+Deze video motiveert me om:
+- Complexe animaties vaker met native CSS te bouwen i.p.v. met JS of libraries.
+- Nieuwe specs (zoals `interpolate-size` of scoped transitions) op de voet te volgen.
+- Betere UX-beslissingen te nemen met motion (denk aan `prefers-reduced-motion`, timing, consistentie).
+- View transitions toe te passen in zowel kleine component-wissels als multi-page navigaties.
 
 > “The tools are in your hands, and the web is your canvas.” – Bramus
