@@ -4,7 +4,7 @@
 
 ## Waar gaat de blogpost over?
 
-In dit artikel introduceert Jen Simmons de nieuwe CSS-functie `contrast-color()`, die het mogelijk maakt voor de browser om automatisch een contrasterende kleur (zwart of wit) te kiezen ten opzichte van een opgegeven achtergrondkleur. Dit vereenvoudigt het ontwerpen van toegankelijke en leesbare interfaces, vooral bij het gebruik van variabele achtergrondkleuren.
+In dit artikel introduceert Jen Simmons de nieuwe CSS-functie `contrast-color()`, die het mogelijk maakt voor de browser om automatisch een contrasterende kleur (zwart of wit) te kiezen ten opzichte van een gegeven achtergrondkleur. Dit maakt het ontwerpen van toegankelijke en leesbare interfaces makkelijker, vooral bij het gebruik van variabele achtergrondkleuren.
 
 ## Wat heb ik geleerd?
 
