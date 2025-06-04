@@ -80,7 +80,7 @@ In deze blogpost onderzoekt Josh W. Comeau het vaak verwarrende gedrag van perce
 
 ## Wat vind ik interessant?
 
-Het artikel biedt een diepgaand inzicht in hoe CSS omgaat met hoogteberekeningen, vooral bij gebruik van percentages. De uitleg over de cirkelreferentie tussen ouder en kind bij hoogte-instellingen was bijzonder verhelderend. Daarnaast is het interessant hoe Flexbox en Grid als oplossingen kunnen dienen voor deze uitdagingen.
+Het artikel biedt een goede inzicht in hoe CSS omgaat met hoogteberekeningen, vooral bij gebruik van percentages. De uitleg over de cirkelreferentie tussen ouder en kind bij hoogte-instellingen was bijzonder verhelderend. Daarnaast is het interessant hoe Flexbox en Grid als oplossingen kunnen dienen voor deze uitdagingen.
 
 ## Wat betekent dit voor mijn ontwikkeling?
 
